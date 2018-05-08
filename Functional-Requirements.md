@@ -1,0 +1,1 @@
+This page documents the functional requirement of Scraper Warehouse
