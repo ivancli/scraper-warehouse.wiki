@@ -1,0 +1,1 @@
+This page documents the architecture design of Scraper Warehouse
